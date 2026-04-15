@@ -1,0 +1,4 @@
+django
+djangorestframework
+google-genai
+python-dotenv
